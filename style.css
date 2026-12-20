@@ -1,0 +1,249 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+	user-select: none;
+}
+canvas{
+	position: absolute;
+	background-color: transparent;
+	display: block;
+	margin: auto;
+	z-index: 2;
+}
+body{
+	background-image: url('assets/others/bg.png');
+	background-size: 100% 100vh;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+.barsArea, .weaponDetails{
+	position: absolute;
+	margin: 10px;
+	z-index: 4;
+	font-family: 'Arial';
+}
+.barsArea img{
+	width: 35px;
+	height: 35px;
+	display: block;
+	z-index: 65;
+	position: relative;
+	margin: 5px;
+}
+.weaponDetails .area{
+	position: relative;
+	margin-left: 400px;
+	z-index: 4;
+	font-weight: bold;
+	border-radius: 7px;
+	border: 2px solid gold;
+	padding: 5px;
+	background-color: rgba(255,255,255,0.6);
+}
+.weaponDetails img, .weaponDetails .heading{
+	width: 90px;
+}
+.weaponDetails .bullets{
+	position: relative;
+	bottom: 15px;
+}
+.wpnArea{
+	display: inline-block;
+}
+.bombArea img{
+	width: 45px;
+}
+.bombArea{
+	margin-left: 15px;
+	position: relative;
+	bottom: 15px;
+}
+.notifyBox{
+	margin: 0;
+	border-radius: 20px;
+	background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('assets/others/bg2.png');
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	color: white;
+	text-shadow: 3px 3px 3px black;
+	font-size: 60px;
+	text-align: center;
+	padding: 30px;
+	width: 450px;
+	position: fixed;
+	top: 50vh;
+	transform: translateY(-50%);
+	left: calc(50% - 200px - 20px);
+	border: 5px solid purple;
+	box-shadow: 5px 5px 5px violet;
+	font-weight: bold;
+	font-family: 'Magneto';
+	z-index: 99;
+}
+#notifyText{
+	margin-bottom: 25px;
+}
+.notifyScores{
+	font-size: 30px;
+}
+button.start{
+	border-radius: 50px;
+	display: block;
+	margin: 20px auto 40px auto;
+	font-size: 35px;
+	background-color: gold;
+	font-weight: bold;
+	text-align: center;
+	padding: 20px;
+	width: 30%;
+	cursor: pointer;
+	outline: none;
+	border: 3px solid purple;
+	font-family: 'Magneto';
+	color: #9200c7;
+	text-shadow: 5px 5px 5px violet;
+	transition: 0.2s ease-out;
+}
+button.start:hover{
+	transition: 0.2s ease-in;
+	background-color: #ffb61a;
+	box-shadow: 3px 3px 3px violet;
+}
+#replay{
+	font-size: 30px;
+	padding: 10px;
+	width: 50%;
+	background-color: #ffbb00;
+}
+#replay:hover{
+	background-color: #ffa629;
+}
+.logo{
+	border-radius: 15px;
+	height: 70vh;
+	display: block;
+	margin: auto;
+	margin-top: 20px;
+	box-shadow: 5px 10px 15px purple;
+}
+.howToPlay{
+	background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/others/bg2.png');
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	padding: 15px;
+	border-radius: 10px;
+	border: 5px solid gold;
+	width: 70%;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translateX(-50%) translateY(-50%);
+}
+.howToPlay .heading{
+	font-family: 'Magneto';
+	font-size: 55px;
+	font-weight: bold;
+	color: violet;
+	text-shadow: 3px 3px 5px white;
+	text-align: center;
+}
+.instructions{
+	margin: 15px;
+	font-family: 'Arial';
+	font-size: 25px;
+	color: white;
+}
+.ins{
+	margin: 20px;
+}
+.keys{
+	color: cyan;
+	font-weight: bold;
+}
+.howToPlay #okayBtn{
+	font-size: 30px;
+	margin: 0 auto;
+	padding: 15px;
+}
+#htpBtnArea{
+	position: fixed;
+	z-index: 5;
+	top: 15px;
+	left: 15px;
+}
+#htpBtnArea .text{
+	padding-left: 10px;
+	font-size: 25px;
+	color: black;
+	text-shadow: 2px 2px 5px dodgerblue;
+	font-weight: bold;
+	font-family: 'Magneto';
+}
+#qsMark{
+	padding: 10px;
+	text-align: center;
+	color: white;
+	width: 50px;
+	height: 50px;
+	font-size: 25px;
+	line-height: 20px;
+	background-color: gold;
+	border-radius: 10px;
+	border: 3px solid violet;
+	cursor: pointer;
+	font-weight: bold;
+}
+#qsMark:hover{
+	transition: 0.2s ease-in;
+	background-color: #ffcb5c;
+	box-shadow: 1px 1px 3px violet;
+}
+#loadArea{
+	font-family: 'Magneto';
+	font-size: 30px;
+	text-shadow: 3px 3px 5px white;
+	text-align: center;
+	letter-spacing: 0.1em;
+}
+.loading{
+	margin: 50vh auto 15px auto;
+	border-radius: 50px;
+	border: 2px solid black;
+	width: 80%;
+	height: 25px;
+	background-color: white;
+}
+@keyframes loadA{
+	0%{
+		width: 0%
+	}
+	100%{
+		width: 80%;
+	}
+}
+@keyframes loadB{
+	0%{
+		width: 80%
+	}
+	100%{
+		width: 100%;
+	}
+}
+#loadBar{
+	background-color: dodgerblue;
+	height: 100%;
+	border-radius: 50px;
+}
+.loadA{
+	animation: loadA 5s linear forwards;
+}
+.loadB{
+	animation: loadB 1s linear forwards;
+}
+
+.hidden{
+	display: none;
+}

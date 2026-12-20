@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<link id="favicon" rel="shortcut icon" href="assets/others/icon.png">
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<title>Robo Rampage</title>
+</head>
+<body oncontextmenu="return false">
+
+	<div id="loadArea">
+		<div class="loading">
+			<div id="loadBar" class="loadA"></div>
+		</div>
+		<div class="text">Loading game... Please wait</div>
+	</div>
+
+	<div class="introBox hidden" id="introBox">
+		<img draggable="false" src="assets/others/icon.png" class="logo">
+		<button class="start" id="start">Play!</button>
+	</div>
+
+	<div id="htpBtnArea" class="hidden">
+		<button id="qsMark">
+			<i class="fa fa-question-circle-o"></i>
+		</button>
+		<span class="text">How to Play</span>
+	</div>
+
+	<div class="howToPlay hidden" id="howToPlay">
+		<div class="heading">
+			How to Play
+		</div>
+		<div class="instructions">
+			<div class="ins">
+				1) Press <span class="keys">Arrow Keys</span> to move [<span class="keys">Up Arrow Key</span> for Jetpack]
+			</div>
+			<div class="ins">
+				2) Use the <span class="keys">Mouse</span> over the Aiming Circle (in the bottom right corner) in order to aim
+			</div>
+			<div class="ins">
+				3) Press and hold the <span class="keys">Left Mouse Button</span> to fire using gun
+			</div>
+			<div class="ins">
+				4) Press the <span class="keys">Right Mouse Button</span> for a close-range Bomb attack
+			</div>
+			<div class="ins">
+				5) Gun Reload will be done automatically, however press <span class="keys">Ctrl Key</span> to reload manually
+			</div>
+			<button id="okayBtn" class="start">Okay</button>
+		</div>
+	</div>
+
+	<div class="notifyBox hidden" id="notifyBox">
+		<div id="notifyText">Game Over!</div>
+		<div class="notifyScores">
+			Your Score: <span id="notifyScore"></span>
+			<br>
+			High Score: <span id="notifyHighScore"></span>
+		</div>
+		<button id="replay" class="start">Replay!</button>
+	</div>
+
+	<main id="gameArea" class="hidden">
+		<div class="barsArea">
+			<img draggable="false" src="assets/others/health.png">
+			<img draggable="false" src="assets/others/jetpack.png" class="jet">
+		</div>
+		<div class="weaponDetails">
+			<div class="area">
+				<div class="gunArea wpnArea">
+					<div class="heading">Gun</div>
+					<img draggable="false" src="assets/weapons/gun.png" id="gunImg">
+					<div class="bullets">
+						Bullets:
+						<span id="bltCount">100</span>
+					</div>
+				</div>
+				<div class="bombArea wpnArea">
+					<div class="heading">Bomb</div>
+					<img draggable="false" src="assets/weapons/bomb.png" id="bombImg">
+					<div class="bombs">
+						You have:
+						<span id="bmbCount">1</span>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div id="cnvArea" class="">
+			<canvas id="cnv" height="600" width="800"></canvas>
+			<canvas id="pBmbCnv" height="600" width="800"></canvas>
+			<canvas id="pBltCnv" height="600" width="800"></canvas>
+			<canvas id="eBltCnv" height="600" width="800"></canvas>
+			<canvas id="pCnv" height="600" width="800"></canvas>
+			<canvas id="eCnv" height="600" width="800"></canvas>
+		</div>
+	</main>
+
+	<script type="text/javascript" src="script.js"></script>
+</body>
+</html>
