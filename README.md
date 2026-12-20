@@ -1,44 +1,26 @@
-# Robo Rampage
+# RoboRampage
 
-A browser-based 2D action game built with HTML, CSS, and vanilla JavaScript. Control a jetpack-equipped character, fight incoming enemies, and try to beat your high score.
+A browser-based game project built using HTML, CSS, and JavaScript.
+
+## Live Demo
+
+[Play RoboRampage](https://robo-rampage-five.vercel.app/)
 
 ## Features
 
-- Canvas-based gameplay rendered across multiple layered canvases.
-- Player movement, jumping/jetpack flight, and directional character animations.
-- Enemies that move and fire at the player.
-- Aiming and shooting with a mouse-controlled aim direction.
-- Gun ammunition with automatic and manual reloading.
-- A limited-use bomb attack with a recharge period.
-- Health and jetpack energy indicators.
-- Score tracking and a high score saved in the browser using `localStorage`.
-- Loading screen, instructions, game-over screen, and replay option.
+- Interactive gameplay.
+- Character animations using sprite assets.
+- Enemy characters and movement.
+- Multiple animation states.
+- Custom game visuals and controls.
 
-## Controls
-
-| Input | Action |
-|---|---|
-| `←` / `→` | Move left / right |
-| `↑` | Use the jetpack |
-| Mouse movement | Aim |
-| Hold left mouse button | Fire the gun |
-| Right mouse button | Use the bomb attack |
-| `Ctrl` | Reload manually |
-
-The game also includes an in-game **How to Play** screen.
-
-4. Open (https://robo-rampage-five.vercel.app) in your browser.
-
-## Built with
+## Technologies Used
 
 - HTML5
 - CSS3
-- JavaScript
-- HTML Canvas API
-- Browser `localStorage`
-- Font Awesome 4.7 (loaded from cdnjs)
+- JavaScript (Vanilla)
 
-## Project structure
+## Project Structure
 
 ```text
 RoboRampage/
@@ -47,17 +29,26 @@ RoboRampage/
 │   ├── fly/
 │   ├── idle/
 │   ├── others/
-│   ├── run/
-│   └── weapons/
+│   └── run/
 ├── index.html
 ├── script.js
 ├── style.css
 └── README.md
 ```
 
-## Notes
+## How to Run Locally
 
-- The high score is stored in the browser's `localStorage`, so it is specific to the browser and origin being used.
-- The game loads its visual assets from the `assets/` directory. Keep that directory structure intact.
-- Font Awesome is loaded from an external CDN, so an internet connection is needed for its icons to appear.
-- The project has been designed primarily for keyboard-and-mouse play on a desktop browser.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/aneekdas007/Robo-Rampage.git
+   ```
+
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+## Deployment
+
+Deployed using Vercel.
+
+[Live Application](https://robo-rampage-five.vercel.app/)
