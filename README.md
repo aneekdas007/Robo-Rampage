@@ -27,9 +27,7 @@ A browser-based 2D action game built with HTML, CSS, and vanilla JavaScript. Con
 
 The game also includes an in-game **How to Play** screen.
 
-4. Open [http://localhost:8000](http://localhost:8000) in your browser.
-
-You can also use another simple static-file server. Running through a local server is recommended rather than opening `index.html` directly.
+4. Open (https://robo-rampage-five.vercel.app) in your browser.
 
 ## Built with
 
